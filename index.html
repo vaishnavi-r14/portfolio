@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="vaishnavi R — Creative learner.">
+  <title>vaishnavi R</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1a1a1a;
+      --muted: #595959;
+      --border: #e0e0e0;
+      --accent: #0b57d0;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121212;
+        --text: #ededed;
+        --muted: #a3a3a3;
+        --border: #2c2c2c;
+        --accent: #7cacf8;
+      }
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: clamp(2rem, 6vw, 4rem) 1.25rem;
+      max-width: 42rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.6;
+      text-align: left;
+    }
+
+    .photo {
+      display: block;
+      width: 64px;
+      height: 64px;
+      object-fit: cover;
+      border-radius: 4px;
+      margin-bottom: 1rem;
+    }
+
+    .photo[hidden] {
+      display: none;
+    }
+
+    header {
+      padding-bottom: 1.5rem;
+    }
+
+    h1 {
+      margin: 0 0 0.25rem;
+      font-size: 1.5rem;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+
+    .tagline {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    section {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem 0;
+    }
+
+    h2 {
+      margin: 0 0 0.75rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    dl {
+      margin: 0;
+      display: grid;
+      grid-template-columns: 7rem 1fr;
+      gap: 0.5rem 1rem;
+    }
+
+    dt {
+      color: var(--muted);
+    }
+
+    dd {
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 0.15em;
+    }
+
+    a:hover {
+      text-decoration-thickness: 2px;
+    }
+
+    @media (max-width: 30rem) {
+      dl {
+        grid-template-columns: 1fr;
+        gap: 0.25rem;
+      }
+
+      dd + dt {
+        margin-top: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img
+      src="photo.jpg"
+      alt="vaishnavi R"
+      class="photo"
+      width="64"
+      height="64"
+      hidden
+      onload="this.hidden = false"
+      onerror="this.remove()"
+    >
+    <h1>vaishnavi R</h1>
+    <p class="tagline">Creative learner.</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="about-heading">
+      <h2 id="about-heading">About</h2>
+      <dl>
+        <dt>City</dt>
+        <dd>Mysore</dd>
+      </dl>
+    </section>
+
+    <section aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <dl>
+        <dt>Email</dt>
+        <dd><a href="mailto:vaishnaviravi314@gmail.com">vaishnaviravi314@gmail.com</a></dd>
+      </dl>
+    </section>
+  </main>
+</body>
+</html>
